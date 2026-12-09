@@ -1,6 +1,6 @@
-# Chan · Legal & Support
+# ZenListen · Legal & Support
 
-Public privacy policy, terms of use and support pages for the **Chan / 禅净听** sound meditation app.
+Public privacy policy, terms of use and support pages for the **ZenListen / Zen 禅听 / Zen 禪聽** sound meditation app.
 
 - English: https://jackygu2006.github.io/chan-legal/privacy/ · https://jackygu2006.github.io/chan-legal/terms/ · https://jackygu2006.github.io/chan-legal/support/
 - 简体中文: https://jackygu2006.github.io/chan-legal/privacy/zh-hans/ · https://jackygu2006.github.io/chan-legal/terms/zh-hans/ · https://jackygu2006.github.io/chan-legal/support/zh-hans/
